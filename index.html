@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Site Complet HTML, CSS, JS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Meniu -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">LogoSite</div>
+            <ul class="nav-links">
+                <li><a href="#home">Acasă</a></li>
+                <li><a href="#about">Despre</a></li>
+                <li><a href="#services">Servicii</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button id="theme-btn">🌙</button>
+        </nav>
+    </header>
+
+    <!-- Secțiunea 1 -->
+    <section id="home" class="hero">
+        <h1>Bine ai venit pe site-ul meu</h1>
+        <p>Acesta este un exemplu complet în HTML, CSS și JavaScript.</p>
+        <a href="#services" class="btn">Află mai mult</a>
+    </section>
+
+    <!-- Secțiunea 2 -->
+    <section id="about">
+        <h2>Despre Noi</h2>
+        <p>Suntem o echipă pasionată de tehnologie și design web, creând experiențe digitale atractive și funcționale.</p>
+    </section>
+
+    <!-- Secțiunea 3 -->
+    <section id="services">
+        <h2>Serviciile Noastre</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>Web Design</h3>
+                <p>Creăm site-uri moderne și responsive.</p>
+            </div>
+            <div class="card">
+                <h3>Programare</h3>
+                <p>Dezvoltăm aplicații web rapide și sigure.</p>
+            </div>
+            <div class="card">
+                <h3>Optimizare SEO</h3>
+                <p>Îți facem site-ul vizibil în Google.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Secțiunea 4 -->
+    <section id="contact">
+        <h2>Contact</h2>
+        <form id="contactForm">
+            <input type="text" placeholder="Nume" required>
+            <input type="email" placeholder="Email" required>
+            <textarea placeholder="Mesaj" required></textarea>
+            <button type="submit">Trimite</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Site Complet. Toate drepturile rezervate.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
